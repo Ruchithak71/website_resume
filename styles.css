@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lightgray; /* Simple background color */
+    color: black;
+}
+
+.container {
+    width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px gray;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid blue; /* Professional border color */
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: darkblue; /* Header accent color */
+    margin-bottom: 5px;
+}
+
+/* Navigation Bar Styling */
+nav {
+    text-align: center;
+    background-color: darkblue;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: lightgreen; /* Hover effect */
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+}
+
+h3 {
+    color: blue;
+    border-bottom: 1px dashed lightgray;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li strong {
+    display: inline-block;
+    width: 150px; /* Aligns data nicely */
+}
